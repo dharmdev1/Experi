@@ -1,0 +1,104 @@
+[
+    {
+        "id": 1,
+        "name":"Free Book",
+        "title":"lorem ipsum dolor sit amet",
+        "author":"developer",
+        "price": 280,
+        "category":"Paid",
+        "image": "./6920933.jpg"
+    },
+    {
+        "id": 2,
+        "name":"Free Book",
+        "title":"lorem ipsum dolor sit amet",
+        "author":"developer",
+        "price": 280,
+        "category":"Free",
+        "image": "./6920933.jpg"
+    },
+    {
+        "id": 3,
+        "name":"Free Book",
+        "title":"lorem ipsum dolor sit amet",
+        "author":"developer",
+        "price": 280,
+        "category":"Free",
+        "image": "./6920933.jpg"
+    },
+    {
+        "id": 4,
+        "name":"Free Book",
+        "title":"story of book",
+        "author":"developer",
+        "price": 280,
+        "category":"Free",
+        "image": "./6920933.jpg"
+    },
+    {
+         "id": 5,
+        "name":"Free Book",
+        "title":"lorem ipsum dolor sit amet",
+        "author":"developer",
+        "price": 280,
+        "category":"Free",
+        "image": "./6920933.jpg"
+    },
+    {
+        "id": 6,
+        "name":"Free Book",
+        "title":"lorem ipsum dolor sit amet",
+        "author":"developer",
+        "price": 280,
+        "category":"Free",
+        "image": "./6920933.jpg"
+    },
+    {
+        "id": 7,
+        "name":"Free Book",
+        "title":"lorem ipsum dolor sit amet",
+        "author":"developer",
+        "price": 280,
+        "category":"Free",
+        "image": "./6920933.jpg"
+    },
+    {
+        "id": 8,
+        "name":"Free Book",
+        "title":"story of book",
+        "author":"developer",
+        "price": 280,
+        "category":"Free",
+        "image": "./6920933.jpg"
+    },
+    {
+        "id": 9,
+        "name":"Free Book",
+        "title":"story of book",
+        "author":"developer",
+        "price": 280,
+        "category":"Free",
+        "image": "./6920933.jpg"
+    },
+    {
+        "id": 10,
+        "name":"Free Book",
+        "title":"story of book",
+        "author":"developer",
+        "price": 280,
+        "category":"Free",
+        "image": "./6920933.jpg"
+    },
+    {
+        "id": 11,
+        "name":"Free Book",
+        "title":"story of book",
+        "author":"developer",
+        "price": 280,
+        "category":"Free",
+        "image": "./6920933.jpg"
+    }
+    
+
+    
+]
